@@ -1,0 +1,6 @@
+This is the file handling test.txt
+we will open file in 4 type
+* 'r' => read only
+* 'w' => write only
+* 'a' => append
+* 'w+'=> read and write
